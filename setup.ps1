@@ -17,7 +17,7 @@ function Invoke-DnsAiSetup {
                    'https://dns-ai.ru/endpoints.json')
     $Template  = 'https://dns.dns-ai.ru/dns-query'
     $ExeUrl    = 'https://github.com/confeden/DNS-AI/releases/latest/download/DNS-AI.exe'
-    $BuiltinV4 = @('45.15.184.29', '46.29.165.153')
+    $BuiltinV4 = @('46.29.165.153')
     $BuiltinV6 = @('2a12:5940:d4ef::2', '2a00:b700:3::1:96')
     $DohKey    = 'HKLM:\SYSTEM\CurrentControlSet\Services\Dnscache\InterfaceSpecificParameters'
     $SkipName  = 'Hyper-V|VMware|VirtualBox|WSL|vEthernet|TAP|WireGuard|Wintun|Tailscale|ZeroTier|Amnezia|OpenVPN|Loopback|Virtual'
